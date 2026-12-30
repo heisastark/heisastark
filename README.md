@@ -2,7 +2,6 @@
   <img src="./assets/banner.svg" alt="Yashasvi Sinha - SE2 @ Microsoft | Full Stack Engineering, Distributed Systems, RAG/LLM Evaluation Pipelines" width="100%" />
 
   <p>
-    <a href="https://yashasvi-cachemiss.vercel.app/Yashasvi_Sinha_Software_Engineer.pdf"><img src="https://img.shields.io/badge/Resume-PDF-22c55e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" /></a>
     <a href="https://linkedin.com/in/yashasvisinha"><img src="https://img.shields.io/badge/LinkedIn-yashasvisinha-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://leetcode.com/u/heisastark/"><img src="https://img.shields.io/badge/LeetCode-heisastark-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   </p>
