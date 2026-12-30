@@ -21,6 +21,14 @@ Software engineering enthusiast with 5.5+ years turning complex problems into pr
 
 ---
 
+### Featured Projects
+
+- **[ApplyPilot](https://github.com/heisastark/applypilot)** - Manifest V3 Chrome Extension (`React 19`, `TypeScript`, `Tailwind v4`, `Gemini AI`) with strict JSON JD scoring, deterministic profile matching, and human-in-the-loop review controls.
+- **[movie_buddy](https://github.com/heisastark/movie_buddy)** - Spoiler-free movie recommendation chat app built with `Streamlit` and `Google Gemini`.
+- **[LLD](https://github.com/heisastark/LLD)** - Object-oriented Low-Level Design implementations and design patterns in `Java`.
+
+---
+
 ### Tech Stack
 
 <table>
