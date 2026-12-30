@@ -20,7 +20,7 @@ Software engineering enthusiast with 5.5+ years turning complex problems into pr
 
 ---
 
-### Featured Projects
+### Side Projects
 
 - **[JobAutopilot](https://github.com/heisastark/job-autopilot)** - Modular Python 3.11+ job matching & application pipeline (`httpx`, `Pydantic`, `Playwright`, `FastAPI + HTMX`, `SQLite / Cloudflare D1`) with two-stage LLM rubric scoring for matching jobs.
 - **[MovieBuddy](https://github.com/heisastark/movie_buddy)** - Spoiler-free movie recommendation chat app built with `Streamlit` and `Google Gemini`.
