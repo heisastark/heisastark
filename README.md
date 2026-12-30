@@ -25,6 +25,7 @@ Software engineering enthusiast with 5.5+ years turning complex problems into pr
 
 - **[job-autopilot](https://github.com/heisastark/job-autopilot)** - Modular Python 3.11+ job matching & application pipeline (`httpx`, `Pydantic`, `Playwright`, `FastAPI + HTMX`, `SQLite / Cloudflare D1`) with two-stage LLM rubric scoring, fact-grounded tailoring, and CAPTCHA/rate-limit safety guards.
 - **[ApplyPilot](https://github.com/heisastark/applypilot)** - Manifest V3 Chrome Extension (`React 19`, `TypeScript`, `Tailwind v4`, `Vite`, `Gemini AI`) with strict JSON JD scoring, deterministic profile matching, and human-in-the-loop review controls.
+- **[movie_buddy](https://github.com/heisastark/movie_buddy)** - Spoiler-free movie recommendation chat app built with `Streamlit` and `Google Gemini`.
 
 ---
 
