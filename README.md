@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Yashasvi Sinha — SE2 @ Microsoft | Full Stack Engineering, Distributed Systems, RAG/LLM Evaluation Pipelines" width="100%" />
+  <img src="./assets/banner.svg" alt="Yashasvi Sinha - SE2 @ Microsoft | Full Stack Engineering, Distributed Systems, RAG/LLM Evaluation Pipelines" width="100%" />
 
   <p>
     <a href="https://yashasvi-cachemiss.vercel.app/Yashasvi_Sinha_Software_Engineer.pdf"><img src="https://img.shields.io/badge/Resume-PDF-22c55e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" /></a>
@@ -10,16 +10,14 @@
 
 ---
 
-Software engineering enthusiast with 5.5+ years turning complex problems into production-grade full-stack platforms and distributed systems at Microsoft & Oracle — currently building the LLM/RAG evaluation pipelines and agentic harnesses that turn unpredictable models into rock-solid software.
+Software engineering enthusiast with 5.5+ years turning complex problems into production-grade full-stack platforms and distributed systems at Microsoft & Oracle - currently building the LLM/RAG evaluation pipelines and agentic harnesses that turn unpredictable models into rock-solid software.
 
 ### Production Highlights
 
-*Note: My day-to-day Microsoft and Oracle work lives in internal enterprise repositories.*
-
-- **Eval Pipelines (Microsoft):** Built Copilot eval CLI & pipelines (`12+` teams, `500+` daily runs) — **reduced setup time by `~75%`**
-- **Agentic Tooling & MCP (Microsoft):** Built MCP servers & Windows COM tools for Copilot — **improved eval accuracy from `53%` to `96%`**
-- **Full-Stack & Cloud Cost (Oracle):** Led React/TS + Spring Boot platform (`30+` teams) & OCI purge policies — **reduced cloud spend by `$15K/qtr`**
-- **Build & CI/CD Optimization (Oracle):** Architected dependency-aware CI/CD DAG & distributed testing — **reduced build times `60 → 20m` and CI/CD load by `40%`**
+- **Eval Pipelines (Microsoft):** Built Copilot eval CLI & pipelines (`12+` teams, `500+` daily runs) - **reduced setup time by `~75%`**
+- **Agentic Tooling & MCP (Microsoft):** Built MCP servers & Windows COM tools for Copilot - **improved eval accuracy from `53%` to `96%`**
+- **Full-Stack & Cloud Cost (Oracle):** Led React/TS + Spring Boot platform (`30+` teams) & OCI purge policies - **reduced cloud spend by `$15K/qtr`**
+- **Build & CI/CD Optimization (Oracle):** Architected dependency-aware CI/CD DAG & distributed testing - **reduced build times `60 → 20m` and CI/CD load by `40%`**
 
 ---
 
